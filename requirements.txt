@@ -1,0 +1,10 @@
+pandas
+numpy
+requests
+matplotlib
+seaborn
+wordcloud
+nltk
+PySastrawi
+youtube-comment-downloader
+scikit-learn
